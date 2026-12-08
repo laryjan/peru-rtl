@@ -1,0 +1,523 @@
+body {
+    direction: rtl;
+    text-align: right;
+}
+.navbar-brand {
+    margin-right: 0;
+}
+.about-us-img .about-img-2 {
+    left: 0;
+    right: auto;
+}
+.about-title ul li i {
+    padding-left: 5px;
+    padding-right: 0;
+    float: right;
+}
+.best-services-area .best-service-area ul li {
+    padding-right: 35px;
+    padding-left: 0;
+}
+.best-services-area .best-service-area ul li i {
+    margin-left: 5px;
+    margin-right: 0;
+    right: 0;
+    left: auto;
+}
+.choose-bg-area {
+    margin-right: auto;
+    margin-left: 0;
+}
+.choose-bg-area:hover .choose-1 {
+    margin-left: 15px;
+    margin-right: 0;
+}
+.choose-bg-area:hover .choose-2 {
+    margin-right: 15px;
+    margin-left: 0;
+}
+.choose-bg-area:hover .choose-3 {
+    margin-left: 15px;
+    margin-right: 0;
+}
+.choose-bg-area:hover .choose-4 {
+    margin-right: 15px;
+    margin-left: 0;
+}
+.client-details-wrap .owl-dots {
+    right: 0;
+    left: auto;
+}
+.peru-nav .others-option {
+    margin-left: 0;
+}
+.peru-nav .others-option .contact-number {
+    margin-left: 20px;
+    margin-right: 0;
+}
+.peru-nav .others-option .contact-number i {
+    margin-left: 5px;
+    margin-right: 0;
+}
+.ml-auto, .mx-auto {
+    margin-right: auto !important;
+    margin-left: 0 !important;
+}
+.main-nav nav .navbar-nav .nav-item .dropdown-menu {
+    right: 0;
+    left: auto;
+    text-align: right;
+}
+.peru-nav .main-nav nav .navbar-nav .nav-item .dropdown-menu li .dropdown-menu {
+    right: 100%;
+    left: auto;
+}
+.peru-nav .main-nav nav .navbar-nav .nav-item .dropdown-menu li a::after {
+    float: left;
+}
+.dropdown-toggle::after {
+    margin-right: .255em;
+    margin-left: 0;
+}
+.single-team .team-img {
+    border-left: 10px solid #012068;
+    border-right: none;
+}
+.questions-bg-area {
+    margin-right: auto;
+    margin-left: 0;
+}
+.questions-area.two .section-title {
+    text-align: right;
+}
+.faq-accordion .accordion .accordion-title {
+    padding: 12px 50px 12px 20px;
+}
+.faq-accordion .accordion .accordion-title i {
+    right: 0;
+    left: auto;
+}
+.single-widget .address li {
+    padding-right: 40px;
+    padding-left: 0;
+}
+.single-widget .address li i {
+    right: 0;
+    left: auto;
+}
+.footer-bottom-area .social-icon {
+    text-align: left;
+}
+.go-top {
+    left: 15px;
+    right: auto;
+}
+.banner-area {
+    overflow: hidden !important;
+}
+.single-processing::before {
+    left: 0;
+    right: auto;
+}
+.single-processing span {
+    right: -40px;
+    left: auto;
+}
+.features-right-area .features-list .creative-text {
+    padding-right: 70px;
+    padding-left: 0;
+}
+.features-left-area::before {
+    left: -248px;
+    background-position: left;
+    right: auto;
+}
+.features-right-area {
+    margin-right: 50px;
+    margin-left: 0;
+}
+.team-area-two .section-title {
+    text-align: right;
+}
+.widget-area .widget_search form button {
+    left: 0;
+    right: auto;
+}
+.widget-area .widget .widget-title::before {
+    right: 0;
+    left: auto;
+}
+.widget-area .widget_categories ul li {
+    padding-right: 17px;
+    padding-left: 0;
+}
+.widget-area .widget_categories ul li::before {
+    right: 0;
+    left: auto;
+}
+.blog-details-desc .article-content .entry-meta ul li {
+    margin-left: 21px;
+    padding-right: 0;
+}
+.blog-details-desc .article-content .entry-meta ul li:last-child {
+    margin-left: 0;
+}
+.blog-details-desc .article-content .entry-meta ul li {
+    margin-left: 21px;
+    margin-right: 0;
+}
+.blog-details-desc .article-content .entry-meta ul li::before {
+    left: -15px;
+    right: auto;
+}
+.service-list-pro ul li {
+    padding-right: 40px;
+    padding-left: 0;
+}
+.service-list-pro ul li i {
+    right: 0;
+    left: auto;
+}
+.blog-details-desc .article-footer .article-tags span {
+    margin-left: 5px;
+    margin-right: 0;
+}
+.blog-details-desc .article-footer .article-share .social {
+    text-align: left;
+}
+.widget-area .widget-peru-posts-thumb .item .thumb {
+    float: right;
+    margin-left: 15px;
+    margin-right: 0;
+}
+.list-unstyled {
+    text-align: right;
+}
+.questions .contact-form label {
+    float: right;
+}
+.coming-soon-content #timer div:first-child {
+    margin-right: 0;
+    margin-left: 35px;
+}
+.coming-soon-content #timer div:last-child {
+    margin-left: 0;
+    margin-right: 35px;
+}
+.coming-soon-content .newsletter-form button {
+    left: 0;
+    right: auto;
+}
+.coming-soon-content .newsletter-form .input-newsletter {
+    padding-right: 15px;
+    padding-left: 0;
+}
+.sign-up-area .contact-form-action .forget {
+    float: left;
+}
+.sign-up-area .contact-form-action .now-register {
+    float: left;
+}
+blockquote::before {
+    right: 50px;
+    left: auto;
+}
+blockquote::after {
+    right: 0;
+    left: auto;
+}
+.post-navigation .navigation-links .nav-next {
+    text-align: left;
+}
+.comments-area .comment-body {
+    padding-right: 65px;
+    padding-left: 0;
+}
+.comments-area .comments-title::before {
+    right: -25px;
+    left: auto;
+}
+.comments-area .comment-author .avatar {
+    right: -65px;
+    left: auto;
+}
+.comments-area .children {
+    margin-right: 40px;
+    margin-left: 0;
+}
+.comments-area .comment-respond .comment-reply-title::before {
+    right: -25px;
+    left: auto;
+}
+.shop-area .single-product-box .product-image .sale-btn {
+    right: 20px;
+    left: auto;
+}
+.shop-area .woocommerce-topbar .woocommerce-topbar-ordering .nice-select .list .option {
+    text-align: right;
+}
+.shop-area .woocommerce-topbar .woocommerce-topbar-ordering .nice-select {
+    padding: 17px 20px 13px 35px;
+    text-align: right !important;
+}
+.shop-area .woocommerce-topbar .woocommerce-topbar-ordering .nice-select:after {
+    left: 20px;
+    right: auto;
+}
+.cart-area .cart-table table tbody tr td.product-subtotal .remove {
+    float: left;
+}
+.text-right {
+    text-align: left !important;
+}
+.cart-area .cart-totals ul li span {
+    float: left;
+}
+.cart-area .coupon-wrap .nice-select .option {
+    text-align: right;
+}
+.form-check {
+    padding-right: 1.25rem;
+    padding-left: 0;
+}
+.form-check-input {
+    margin-right: -1.25rem;
+    margin-left: 0;
+}
+.checkout-area .billing-details .form-group .nice-select .list .option {
+    text-align: right;
+}
+.checkout-area .order-details .payment-box .payment-method p [type="radio"]:checked + label {
+    padding-right: 27px;
+    padding-left: 0;
+}
+.checkout-area .order-details .payment-box .payment-method p [type="radio"]:checked + label::before {
+    right: 0;
+    left: auto;
+}
+.checkout-area .order-details .payment-box .payment-method p [type="radio"]:checked + label::after {
+    right: 3px;
+    left: auto;
+}
+.checkout-area .order-details .payment-box .payment-method p [type="radio"]:not(:checked) + label {
+    padding-right: 27px;
+    padding-left: 0;
+}
+.checkout-area .order-details .payment-box .payment-method p [type="radio"]:not(:checked) + label::before {
+    right: 0;
+    left: auto;
+}
+.checkout-area .order-details .payment-box .payment-method p [type="radio"]:not(:checked) + label::after {
+    right: 3px;
+    left: auto;
+}
+.shop-details-area .product-details-desc .product-add-to-cart .default-btn {
+    float: left;
+}
+.shop-details-area .product-details-desc .buy-checkbox-btn .cbx span:last-child {
+    padding-right: 4px;
+    padding-left: 0;
+}
+.shop-details-area .product-details-desc .custom-payment-options .payment-methods a img {
+    margin-left: 5px;
+    margin-right: 0;
+}
+.shop-details-area .products-details-tab .tab_content .tabs_item .products-details-tab-content .additional-information {
+    text-align: right;
+}
+.shop-details-area .products-details-tab .tab_content .tabs_item .products-details-tab-content .product-review-form .review-title .btn {
+    left: 0;
+    right: auto;
+}
+.shop-details-area .products-details-tab .tab_content .tabs_item .products-details-tab-content .product-review-form .review-comments .review-item {
+    padding-left: 200px;
+    padding-right: 0;
+}
+.shop-details-area .products-details-tab .tab_content .tabs_item .products-details-tab-content .product-review-form .review-comments .review-item .review-report-link {
+    left: 0;
+    right: auto;
+}
+.banner-area .shape-1 {
+    right: 10px;
+    left: auto;
+}
+.banner-area .shape-3 {
+    right: 30px;
+    left: auto;
+}
+.banner-area .shape-4 {
+    right: 100px;
+    left: auto;
+}
+.banner-area .shape-5 {
+    right: 200px;
+    left: auto;
+}
+.banner-area .shape-9 {
+    right: 800px;
+    left: auto;
+}
+.banner-area .shape-6 {
+    right: 40px;
+    left: auto;
+}
+.banner-area .shape-10 {
+    right: 500px;
+    left: auto;
+}
+.banner-area .shape-7 {
+    right: 325px;
+    left: auto;
+}
+.banner-area .shape-11 {
+    right: 800px;
+    left: auto;
+}
+.hero-slider-area {
+    overflow: hidden;
+}
+[type=email], [type=number], [type=tel], [type=url] {
+    direction: unset;
+}
+.widget-area .widget_categories ul li a span {
+    float: left;
+}
+.choose-area {
+    overflow: hidden;
+}
+
+/*
+Responsive CSS
+============================*/
+@media only screen and (max-width: 767px) {
+    .mean-container a.meanmenu-reveal {
+        left: 15px !important;
+        right: auto !important;
+    }
+    .mean-container .mean-nav ul li a.mean-expand {
+        width: 90%;
+    }
+    .mean-container .mean-nav ul li a.mean-expand {
+        text-align: left;
+        left: 0;
+        right: auto;
+    }
+    .mean-container .mean-nav ul li a {
+        text-align: right;
+    }
+    .mobile-nav .logo {
+        right: 15px !important;
+        left: auto !important;
+    }
+    .choose-area .choose-bg-area .single-box.choose-2 {
+        margin-right: 0;
+        margin-left: 0;
+    }
+    .choose-area .choose-bg-area .single-box.choose-4 {
+        margin-right: 0;
+        margin-left: 0;
+    }
+    .choose-area .choose-bg-area .single-box {
+        margin-left: 10px;
+        margin-right: 25px;
+    }
+    .choose-area .choose-bg-area .single-box.choose-2 {
+        margin-right: 28px;
+        margin-left: -4px;
+    }
+    .choose-area .choose-bg-area .single-box.choose-4 {
+        margin-right: 28px;
+        margin-left: -4px;
+    }
+    .questions-bg-area {
+        margin-left: auto;
+        margin-right: 20px;
+    }
+    .footer-bottom-area .social-icon {
+        text-align: center;
+    }
+    .hero-slider-area {
+        overflow: hidden;
+    }
+    .features-right-area {
+        margin-left: 0;
+        margin-right: 20px;
+    }
+    .shop-details-area .products-details-tab .tab_content .tabs_item .products-details-tab-content .product-review-form .review-comments .review-item {
+        padding-left: 0;
+        padding-right: 0;
+    }
+    .comments-area .comment-body {
+        padding-right: 0;
+    }
+    .comments-area .comment-author .avatar {
+        left: 0;
+        right: auto;
+    }
+}
+
+@media only screen and (min-width: 576px) and (max-width: 767px) {
+  
+}
+
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+    .mean-container a.meanmenu-reveal {
+        left: 15px !important;
+        right: auto !important;
+    }
+    .mean-container .mean-nav ul li a.mean-expand {
+        width: 90%;
+    }
+    .mean-container .mean-nav ul li a.mean-expand {
+        text-align: left;
+        left: 0;
+        right: auto;
+    }
+    .mean-container .mean-nav ul li a {
+        text-align: right;
+    }
+    .mobile-nav .logo {
+        right: 15px !important;
+        left: auto !important;
+    }
+    .choose-area .choose-bg-area .single-box.choose-2 {
+        margin-right: 0;
+        margin-left: 0;
+    }
+    .choose-area .choose-bg-area .single-box.choose-4 {
+        margin-right: 0;
+        margin-left: 0;
+    }
+    .choose-area .choose-bg-area .single-box {
+        margin-left: 10px;
+        margin-right: 25px;
+    }
+    .choose-area .choose-bg-area .single-box.choose-2 {
+        margin-right: 28px;
+        margin-left: -4px;
+    }
+    .choose-area .choose-bg-area .single-box.choose-4 {
+        margin-right: 28px;
+        margin-left: -4px;
+    }
+    .questions-bg-area {
+        margin-left: auto;
+        margin-right: 20px;
+    }
+    .footer-bottom-area .social-icon {
+        text-align: center;
+    }
+    .hero-slider-area {
+        overflow: hidden;
+    }
+}
+
+@media only screen and (min-width : 992px) and (max-width : 1199px) {
+    .hero-slider-area {
+        overflow: hidden;
+    }
+}
+
+@media only screen and (min-width: 1824px) {
+   
+}
